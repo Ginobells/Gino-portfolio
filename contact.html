@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angelica Gino | Contact</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body class="inner-page">
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-brand" href="home.html">Angelica Gino</a>
+            <ul class="site-nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div>
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1>Let's connect.</h1>
+            </div>
+            <div class="contact-links">
+                <a href="mailto:ginoangelica7@gmail.com"><i class="fa-solid fa-envelope"></i><span><small>Email</small>ginoangelica7@gmail.com</span></a>
+                <a href="https://www.facebook.com/angelica.silatan.gino" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i><span><small>Facebook</small>Angelica Gino</span></a>
+                <a href="https://github.com/Ginobells" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><span><small>GitHub</small>@Ginobells</span></a>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="map-heading">
+                <div><p class="eyebrow">MY AREA</p><h2>Places Around Home</h2></div>
+                <form class="place-search" id="place-search" role="search">
+                    <label class="visually-hidden" for="place-search-input">Search map locations</label>
+                    <input id="place-search-input" type="search" list="place-search-options" placeholder="Search a location..." autocomplete="off">
+                    <datalist id="place-search-options"></datalist>
+                    <button type="submit" aria-label="Search map"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+            </div>
+            <p id="map-status" class="map-status" aria-live="polite">Loading map...</p>
+            <div id="experience-map" aria-label="Map of important locations in Manolo Fortich and Dalag-Ayan"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">© <span id="year"></span> Angelica Gino · Personal Portfolio</footer>
+</body>
+</html>
